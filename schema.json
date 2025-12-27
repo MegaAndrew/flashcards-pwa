@@ -1,0 +1,41 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Dictionary",
+    "description": "",
+    "type": "object",
+    "properties": {
+        "title": {
+            "description": "Dictionary title",
+            "type": "string"
+        },
+        "language": {
+            "description": "Dictionary language, ISO 639",
+            "type": "string",
+            "default": "en"
+        },
+        "url": {
+            "description": "Dictionary origin URL",
+            "type": "string",
+            "minItems": 0
+        },
+        "entries": {
+            "description": "Words",
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "term": {
+                        "description": "Term",
+                        "type": "string"
+                    },
+                    "definitions": {
+                        "description": "Definitions by pos",
+                        "type": "array",
+                    }
+                },
+                "required": []
+            }
+        }
+
+    }
+}

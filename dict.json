@@ -1,0 +1,45 @@
+{
+  "name": "Tech Glossary",
+  "entries": [
+    {
+      "term": "API",
+      "definition": "Application Programming Interface; a set of protocols and tools for building software applications, allowing different systems to communicate with each other."
+    },
+    {
+      "term": "Bandwidth",
+      "definition": "The maximum rate of data transfer across a given path in a network, typically measured in bits per second (bps)."
+    },
+    {
+      "term": "Cloud Computing",
+      "definition": "The delivery of computing services—including servers, storage, databases, networking, software, and analytics—over the internet ('the cloud')."
+    },
+    {
+      "term": "Firewall",
+      "definition": "A network security device that monitors and filters incoming and outgoing network traffic based on an organization's previously established security policies."
+    },
+    {
+      "term": "Machine Learning",
+      "definition": "A subset of artificial intelligence that enables systems to automatically learn and improve from experience without being explicitly programmed."
+    },
+    {
+      "term": "Open Source",
+      "definition": "Software with source code that anyone can inspect, modify, and enhance, typically distributed under a license that allows free use and redistribution."
+    },
+    {
+      "term": "VPN",
+      "definition": "Virtual Private Network; a service that encrypts your internet connection and routes it through a server in another location to enhance privacy and security."
+    },
+    {
+      "term": "Algorithm",
+      "definition": "A step-by-step procedure or formula for solving a problem, especially in computing and data processing."
+    },
+    {
+      "term": "Database",
+      "definition": "An organized collection of structured information or data, typically stored electronically in a computer system."
+    },
+    {
+      "term": "Encryption",
+      "definition": "The process of converting information or data into a code to prevent unauthorized access."
+    }
+  ]
+}
